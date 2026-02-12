@@ -1,0 +1,65 @@
+:root {
+  /* Kitchen Palette */
+  --color-bg: #FFF8E1;
+  /* Creamy White */
+  --color-text: #4E342E;
+  /* Dark Brown */
+  --color-primary: #795548;
+  /* Medium Brown */
+  --color-secondary: #D7CCC8;
+  /* Light Brown */
+  --color-accent: #FFAB91;
+  /* Soft Salmon/Orange */
+  --color-white: #FFFFFF;
+  --color-shadow: rgba(78, 52, 46, 0.2);
+
+  /* Fonts */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Fallback to system fonts but keep it clean */
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  background-image: radial-gradient(var(--color-secondary) 1px, transparent 1px);
+  background-size: 20px 20px;
+  /* Subtle polka dot pattern for kitchen feel */
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+/* Scrollbar customized for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
